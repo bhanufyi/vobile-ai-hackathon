@@ -1,0 +1,3963 @@
+{
+  "game_info": {
+    "game_id": "401520434",
+    "date": "2023-11-25T17:00Z",
+    "status": "Final",
+    "teams": {
+      "home": {
+        "name": "Michigan Wolverines",
+        "score": 30,
+        "abbreviation": "MICH"
+      },
+      "away": {
+        "name": "Ohio State Buckeyes",
+        "score": 24,
+        "abbreviation": "OSU"
+      }
+    },
+    "venue": "Unknown",
+    "attendance": 0
+  },
+  "drives": [
+    {
+      "drive_id": "4015204341",
+      "drive_number": 1,
+      "team": "Ohio State Buckeyes",
+      "start_time": "15:00",
+      "start_quarter": 1,
+      "end_time": "13:53",
+      "end_quarter": 1,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101849905",
+          "quarter": 1,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 35,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Tommy Doman kickoff for 65 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434101849908",
+          "quarter": 1,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 75,
+          "possession_text": "OSU 25",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 5 yds to the OSU 30",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434101849910",
+          "quarter": 1,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 2,
+          "distance": 5,
+          "yard_line": 70,
+          "possession_text": "OSU 30",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 1 yd to the OSU 31",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434101849911",
+          "quarter": 1,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 3,
+          "distance": 4,
+          "yard_line": 69,
+          "possession_text": "OSU 31",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434101864601",
+          "quarter": 1,
+          "clock": "13:53",
+          "clock_seconds": 833,
+          "down": 4,
+          "distance": 4,
+          "yard_line": 69,
+          "possession_text": "OSU 31",
+          "play_type": "Punt",
+          "description": "Jesse Mirco punt for 34 yds",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "PUNT",
+      "yards": 6,
+      "play_count": 3
+    },
+    {
+      "drive_id": "4015204342",
+      "drive_number": 2,
+      "team": "Michigan Wolverines",
+      "start_time": "13:53",
+      "start_quarter": 1,
+      "end_time": "12:34",
+      "end_quarter": 1,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101864603",
+          "quarter": 1,
+          "clock": "13:53",
+          "clock_seconds": 833,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 35,
+          "possession_text": "MICH 35",
+          "play_type": "Pass Incompletion",
+          "description": "J.J. McCarthy pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434101864604",
+          "quarter": 1,
+          "clock": "13:53",
+          "clock_seconds": 833,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 35,
+          "possession_text": "MICH 35",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 5 yds to the MICH 40",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434101864605",
+          "quarter": 1,
+          "clock": "13:53",
+          "clock_seconds": 833,
+          "down": 3,
+          "distance": 5,
+          "yard_line": 40,
+          "possession_text": "MICH 40",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Donovan Edwards for no gain to the MICH 40",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434101876501",
+          "quarter": 1,
+          "clock": "12:34",
+          "clock_seconds": 754,
+          "down": 4,
+          "distance": 5,
+          "yard_line": 40,
+          "possession_text": "MICH 40",
+          "play_type": "Punt",
+          "description": "Tommy Doman punt for 36 yds, fair catch by Emeka Egbuka at the OSU 24",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "PUNT",
+      "yards": 5,
+      "play_count": 3
+    },
+    {
+      "drive_id": "4015204343",
+      "drive_number": 3,
+      "team": "Ohio State Buckeyes",
+      "start_time": "12:34",
+      "start_quarter": 1,
+      "end_time": "9:37",
+      "end_quarter": 1,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101876503",
+          "quarter": 1,
+          "clock": "12:34",
+          "clock_seconds": 754,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 76,
+          "possession_text": "OSU 24",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 2 yds to the OSU 26",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434101876504",
+          "quarter": 1,
+          "clock": "12:34",
+          "clock_seconds": 754,
+          "down": 2,
+          "distance": 8,
+          "yard_line": 74,
+          "possession_text": "OSU 26",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to TreVeyon Henderson for 11 yds to the OSU 37 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 11,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434101876505",
+          "quarter": 1,
+          "clock": "12:34",
+          "clock_seconds": 754,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 63,
+          "possession_text": "OSU 37",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434101876506",
+          "quarter": 1,
+          "clock": "12:34",
+          "clock_seconds": 754,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 63,
+          "possession_text": "OSU 37",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for no gain to the OSU 37",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434101876507",
+          "quarter": 1,
+          "clock": "12:34",
+          "clock_seconds": 754,
+          "down": 3,
+          "distance": 10,
+          "yard_line": 63,
+          "possession_text": "OSU 37",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Xavier Johnson for 9 yds to the OSU 46",
+          "scoring_play": false,
+          "yards_gained": 9,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434101906201",
+          "quarter": 1,
+          "clock": "9:37",
+          "clock_seconds": 577,
+          "down": 4,
+          "distance": 1,
+          "yard_line": 54,
+          "possession_text": "OSU 46",
+          "play_type": "Punt",
+          "description": "Jesse Mirco punt for 33 yds",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "PUNT",
+      "yards": 22,
+      "play_count": 5
+    },
+    {
+      "drive_id": "4015204344",
+      "drive_number": 4,
+      "team": "Michigan Wolverines",
+      "start_time": "9:37",
+      "start_quarter": 1,
+      "end_time": "7:41",
+      "end_quarter": 1,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101906203",
+          "quarter": 1,
+          "clock": "9:37",
+          "clock_seconds": 577,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 21,
+          "possession_text": "MICH 21",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 1 yd to the MICH 22",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434101906204",
+          "quarter": 1,
+          "clock": "9:37",
+          "clock_seconds": 577,
+          "down": 2,
+          "distance": 9,
+          "yard_line": 22,
+          "possession_text": "MICH 22",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 5 yds to the MICH 27",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434101906205",
+          "quarter": 1,
+          "clock": "9:37",
+          "clock_seconds": 577,
+          "down": 3,
+          "distance": 4,
+          "yard_line": 27,
+          "possession_text": "MICH 27",
+          "play_type": "Rush",
+          "description": "J.J. McCarthy run for 2 yds to the MICH 29",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434101925801",
+          "quarter": 1,
+          "clock": "7:41",
+          "clock_seconds": 461,
+          "down": 4,
+          "distance": 2,
+          "yard_line": 29,
+          "possession_text": "MICH 29",
+          "play_type": "Punt",
+          "description": "Tommy Doman punt for 71 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "PUNT",
+      "yards": 8,
+      "play_count": 3
+    },
+    {
+      "drive_id": "4015204345",
+      "drive_number": 5,
+      "team": "Ohio State Buckeyes",
+      "start_time": "7:41",
+      "start_quarter": 1,
+      "end_time": "7:32",
+      "end_quarter": 1,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101926701",
+          "quarter": 1,
+          "clock": "7:32",
+          "clock_seconds": 452,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 80,
+          "possession_text": "OSU 20",
+          "play_type": "Pass Interception Return",
+          "description": "Kyle McCord pass intercepted by Will Johnson, return for 18 yds to the OSU 7",
+          "scoring_play": false,
+          "yards_gained": 18,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "INT",
+      "yards": 0,
+      "play_count": 1
+    },
+    {
+      "drive_id": "4015204346",
+      "drive_number": 6,
+      "team": "Michigan Wolverines",
+      "start_time": "7:32",
+      "start_quarter": 1,
+      "end_time": "5:36",
+      "end_quarter": 1,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101926703",
+          "quarter": 1,
+          "clock": "7:32",
+          "clock_seconds": 452,
+          "down": 1,
+          "distance": 7,
+          "yard_line": 93,
+          "possession_text": "OSU 7",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 1 yd to the OSU 6",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434101926704",
+          "quarter": 1,
+          "clock": "7:32",
+          "clock_seconds": 452,
+          "down": 2,
+          "distance": 6,
+          "yard_line": 94,
+          "possession_text": "OSU 6",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 5 yds to the OSU 1",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434101926705",
+          "quarter": 1,
+          "clock": "7:32",
+          "clock_seconds": 452,
+          "down": 3,
+          "distance": 1,
+          "yard_line": 99,
+          "possession_text": "OSU 1",
+          "play_type": "Rush",
+          "description": "Blake Corum run for no gain to the OSU 1",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434101946301",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 4,
+          "distance": 1,
+          "yard_line": 99,
+          "possession_text": "OSU 1",
+          "play_type": "Rushing Touchdown",
+          "description": "Blake Corum run for 1 yd for a TD (James Turner KICK)",
+          "scoring_play": true,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "TD",
+      "yards": 7,
+      "play_count": 4
+    },
+    {
+      "drive_id": "4015204347",
+      "drive_number": 7,
+      "team": "Ohio State Buckeyes",
+      "start_time": "5:36",
+      "start_quarter": 1,
+      "end_time": "2:13",
+      "end_quarter": 1,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101946303",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 35,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Tommy Doman kickoff for 65 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434101946305",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 75,
+          "possession_text": "OSU 25",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 4 yds to the OSU 29",
+          "scoring_play": false,
+          "yards_gained": 4,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434101946306",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 2,
+          "distance": 6,
+          "yard_line": 71,
+          "possession_text": "OSU 29",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 2 yds to the OSU 31",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434101946307",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 3,
+          "distance": 4,
+          "yard_line": 69,
+          "possession_text": "OSU 31",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Marvin Harrison Jr. for 24 yds to the MICH 45 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 24,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434101946308",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 45,
+          "possession_text": "MICH 45",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434101946309",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 45,
+          "possession_text": "MICH 45",
+          "play_type": "Penalty",
+          "description": "Michigan Penalty, Face mask (15 yards) (Derrick Moore) to the MICH 27 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 15,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434101946310",
+          "quarter": 1,
+          "clock": "5:36",
+          "clock_seconds": 336,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 27,
+          "possession_text": "MICH 27",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 3 yds to the MICH 24",
+          "scoring_play": false,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434101977801",
+          "quarter": 1,
+          "clock": "2:21",
+          "clock_seconds": 141,
+          "down": 3,
+          "distance": 7,
+          "yard_line": 24,
+          "possession_text": "MICH 24",
+          "play_type": "Timeout",
+          "description": "Timeout Ohio State, clock 02:21",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 9,
+          "id": "401520434101977802",
+          "quarter": 1,
+          "clock": "2:21",
+          "clock_seconds": 141,
+          "down": 2,
+          "distance": 7,
+          "yard_line": 24,
+          "possession_text": "MICH 24",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 10,
+          "id": "401520434101977803",
+          "quarter": 1,
+          "clock": "2:21",
+          "clock_seconds": 141,
+          "down": 3,
+          "distance": 7,
+          "yard_line": 24,
+          "possession_text": "MICH 24",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 11,
+          "id": "401520434101978601",
+          "quarter": 1,
+          "clock": "2:13",
+          "clock_seconds": 133,
+          "down": 4,
+          "distance": 7,
+          "yard_line": 24,
+          "possession_text": "MICH 24",
+          "play_type": "Field Goal Good",
+          "description": "Jayden Fielding 43 yd FG GOOD",
+          "scoring_play": true,
+          "yards_gained": 43,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "FG",
+      "yards": 51,
+      "play_count": 9
+    },
+    {
+      "drive_id": "4015204348",
+      "drive_number": 8,
+      "team": "Michigan Wolverines",
+      "start_time": "2:13",
+      "start_quarter": 1,
+      "end_time": "10:22",
+      "end_quarter": 2,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434101978602",
+          "quarter": 1,
+          "clock": "2:13",
+          "clock_seconds": 133,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 65,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Jayden Fielding kickoff for 63 yds",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434101978604",
+          "quarter": 1,
+          "clock": "2:13",
+          "clock_seconds": 133,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 25,
+          "possession_text": "MICH 25",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Roman Wilson for 9 yds to the MICH 34",
+          "scoring_play": false,
+          "yards_gained": 9,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434101978605",
+          "quarter": 1,
+          "clock": "2:13",
+          "clock_seconds": 133,
+          "down": 2,
+          "distance": 1,
+          "yard_line": 34,
+          "possession_text": "MICH 34",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 2 yds to the MICH 36 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434101997101",
+          "quarter": 1,
+          "clock": "0:28",
+          "clock_seconds": 28,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 52,
+          "possession_text": "OSU 48",
+          "play_type": "Timeout",
+          "description": "Timeout Ohio State, clock 00:28",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434101997102",
+          "quarter": 1,
+          "clock": "0:28",
+          "clock_seconds": 28,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 36,
+          "possession_text": "MICH 36",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Colston Loveland for 16 yds to the OSU 48 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 16,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434101997103",
+          "quarter": 1,
+          "clock": "0:28",
+          "clock_seconds": 28,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 52,
+          "possession_text": "OSU 48",
+          "play_type": "Pass Incompletion",
+          "description": "J.J. McCarthy pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434101999901",
+          "quarter": 1,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 52,
+          "possession_text": "OSU 48",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 2 yds to the OSU 46",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434101999902",
+          "quarter": 1,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 0,
+          "distance": 10,
+          "yard_line": 54,
+          "possession_text": "",
+          "play_type": "End Period",
+          "description": "End of 1st Quarter",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 9,
+          "id": "401520434102857801",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 4,
+          "distance": 1,
+          "yard_line": 61,
+          "possession_text": "OSU 39",
+          "play_type": "Timeout",
+          "description": "Timeout Michigan, clock 14:21",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 10,
+          "id": "401520434102857802",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 3,
+          "distance": 8,
+          "yard_line": 54,
+          "possession_text": "OSU 46",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to AJ Barner for 7 yds to the OSU 39",
+          "scoring_play": false,
+          "yards_gained": 7,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 11,
+          "id": "401520434102857803",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 4,
+          "distance": 1,
+          "yard_line": 61,
+          "possession_text": "OSU 39",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 1 yd to the OSU 38 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 12,
+          "id": "401520434102857804",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 62,
+          "possession_text": "OSU 38",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 2 yds to the OSU 36",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 13,
+          "id": "401520434102857805",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 2,
+          "distance": 8,
+          "yard_line": 64,
+          "possession_text": "OSU 36",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 2 yds to the OSU 34",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 14,
+          "id": "401520434102857806",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 3,
+          "distance": 6,
+          "yard_line": 66,
+          "possession_text": "OSU 34",
+          "play_type": "Rush",
+          "description": "J.J. McCarthy run for 5 yds to the OSU 29",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 15,
+          "id": "401520434102857807",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 4,
+          "distance": 1,
+          "yard_line": 71,
+          "possession_text": "OSU 29",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Colston Loveland for 7 yds to the OSU 22 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 7,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 16,
+          "id": "401520434102857808",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 78,
+          "possession_text": "OSU 22",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for no gain to the OSU 22",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 17,
+          "id": "401520434102857809",
+          "quarter": 2,
+          "clock": "14:21",
+          "clock_seconds": 861,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 78,
+          "possession_text": "OSU 22",
+          "play_type": "Pass Incompletion",
+          "description": "J.J. McCarthy pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 18,
+          "id": "401520434102897701",
+          "quarter": 2,
+          "clock": "10:22",
+          "clock_seconds": 622,
+          "down": 3,
+          "distance": 10,
+          "yard_line": 78,
+          "possession_text": "OSU 22",
+          "play_type": "Passing Touchdown",
+          "description": "J.J. McCarthy pass complete to Roman Wilson for 22 yds for a TD (James Turner KICK)",
+          "scoring_play": true,
+          "yards_gained": 22,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "TD",
+      "yards": 75,
+      "play_count": 14
+    },
+    {
+      "drive_id": "4015204349",
+      "drive_number": 9,
+      "team": "Ohio State Buckeyes",
+      "start_time": "10:17",
+      "start_quarter": 2,
+      "end_time": "6:27",
+      "end_quarter": 2,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434102898201",
+          "quarter": 2,
+          "clock": "10:17",
+          "clock_seconds": 617,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 35,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Tommy Doman kickoff for 65 yds",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434102898203",
+          "quarter": 2,
+          "clock": "10:17",
+          "clock_seconds": 617,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 73,
+          "possession_text": "OSU 27",
+          "play_type": "Rush",
+          "description": "Chip Trayanum run for 9 yds to the OSU 36",
+          "scoring_play": false,
+          "yards_gained": 9,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434102898204",
+          "quarter": 2,
+          "clock": "10:17",
+          "clock_seconds": 617,
+          "down": 2,
+          "distance": 1,
+          "yard_line": 64,
+          "possession_text": "OSU 36",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Cade Stover for 32 yds to the MICH 32 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 32,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434102898205",
+          "quarter": 2,
+          "clock": "10:17",
+          "clock_seconds": 617,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 32,
+          "possession_text": "MICH 32",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Emeka Egbuka for 6 yds to the MICH 26",
+          "scoring_play": false,
+          "yards_gained": 6,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434102898206",
+          "quarter": 2,
+          "clock": "10:17",
+          "clock_seconds": 617,
+          "down": 2,
+          "distance": 4,
+          "yard_line": 26,
+          "possession_text": "MICH 26",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to TreVeyon Henderson for 7 yds to the MICH 19 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 7,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434102898209",
+          "quarter": 2,
+          "clock": "10:17",
+          "clock_seconds": 617,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 19,
+          "possession_text": "MICH 19",
+          "play_type": "Penalty",
+          "description": "Michigan Penalty, Defensive Holding (Mason Graham) to the MICH 8 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 4,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434102898210",
+          "quarter": 2,
+          "clock": "10:17",
+          "clock_seconds": 617,
+          "down": 1,
+          "distance": 7,
+          "yard_line": 7,
+          "possession_text": "MICH 7",
+          "play_type": "Rush",
+          "description": "Chip Trayanum run for 4 yds to the MICH 3",
+          "scoring_play": false,
+          "yards_gained": 4,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434102937201",
+          "quarter": 2,
+          "clock": "6:27",
+          "clock_seconds": 387,
+          "down": 2,
+          "distance": 3,
+          "yard_line": 3,
+          "possession_text": "MICH 3",
+          "play_type": "Passing Touchdown",
+          "description": "Kyle McCord pass complete to Emeka Egbuka for 3 yds for a TD (Jayden Fielding KICK)",
+          "scoring_play": true,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "TD",
+      "yards": 73,
+      "play_count": 7
+    },
+    {
+      "drive_id": "40152043410",
+      "drive_number": 10,
+      "team": "Michigan Wolverines",
+      "start_time": "6:27",
+      "start_quarter": 2,
+      "end_time": "3:23",
+      "end_quarter": 2,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434102937203",
+          "quarter": 2,
+          "clock": "6:27",
+          "clock_seconds": 387,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 65,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Jayden Fielding kickoff for 65 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434102937205",
+          "quarter": 2,
+          "clock": "6:27",
+          "clock_seconds": 387,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 25,
+          "possession_text": "MICH 25",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Donovan Edwards for 5 yds to the MICH 30",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434102937206",
+          "quarter": 2,
+          "clock": "6:27",
+          "clock_seconds": 387,
+          "down": 2,
+          "distance": 5,
+          "yard_line": 30,
+          "possession_text": "MICH 30",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Cornelius Johnson for 19 yds to the MICH 49 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 19,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434102937207",
+          "quarter": 2,
+          "clock": "6:27",
+          "clock_seconds": 387,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 49,
+          "possession_text": "MICH 49",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 3 yds to the OSU 48",
+          "scoring_play": false,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434102937208",
+          "quarter": 2,
+          "clock": "6:27",
+          "clock_seconds": 387,
+          "down": 2,
+          "distance": 7,
+          "yard_line": 52,
+          "possession_text": "OSU 48",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 2 yds to the OSU 46",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434102937209",
+          "quarter": 2,
+          "clock": "6:27",
+          "clock_seconds": 387,
+          "down": 3,
+          "distance": 5,
+          "yard_line": 54,
+          "possession_text": "OSU 46",
+          "play_type": "Sack",
+          "description": "J.J. McCarthy sacked by Jack Sawyer for a loss of 5 yards to the MICH 49",
+          "scoring_play": false,
+          "yards_gained": -5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434102967601",
+          "quarter": 2,
+          "clock": "3:23",
+          "clock_seconds": 203,
+          "down": 4,
+          "distance": 10,
+          "yard_line": 49,
+          "possession_text": "MICH 49",
+          "play_type": "Punt",
+          "description": "Tommy Doman punt for 49 yds, downed at the OSU 2",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "PUNT",
+      "yards": 24,
+      "play_count": 5
+    },
+    {
+      "drive_id": "40152043411",
+      "drive_number": 11,
+      "team": "Ohio State Buckeyes",
+      "start_time": "3:23",
+      "start_quarter": 2,
+      "end_time": "0:00",
+      "end_quarter": 2,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434102967603",
+          "quarter": 2,
+          "clock": "3:23",
+          "clock_seconds": 203,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 98,
+          "possession_text": "OSU 2",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 2 yds to the OSU 4",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434102967604",
+          "quarter": 2,
+          "clock": "3:23",
+          "clock_seconds": 203,
+          "down": 2,
+          "distance": 8,
+          "yard_line": 96,
+          "possession_text": "OSU 4",
+          "play_type": "Rush",
+          "description": "Chip Trayanum run for 1 yd to the OSU 5",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434102967605",
+          "quarter": 2,
+          "clock": "3:23",
+          "clock_seconds": 203,
+          "down": 3,
+          "distance": 7,
+          "yard_line": 95,
+          "possession_text": "OSU 5",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Julian Fleming for 9 yds to the OSU 14 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 9,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434102967606",
+          "quarter": 2,
+          "clock": "3:23",
+          "clock_seconds": 203,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 86,
+          "possession_text": "OSU 14",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Marvin Harrison Jr. for 44 yds to the MICH 42 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 44,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434102967607",
+          "quarter": 2,
+          "clock": "3:23",
+          "clock_seconds": 203,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 42,
+          "possession_text": "MICH 42",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434102967608",
+          "quarter": 2,
+          "clock": "3:23",
+          "clock_seconds": 203,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 42,
+          "possession_text": "MICH 42",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to TreVeyon Henderson for 1 yd to the MICH 41",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434102999602",
+          "quarter": 2,
+          "clock": "0:03",
+          "clock_seconds": 3,
+          "down": 4,
+          "distance": 2,
+          "yard_line": 34,
+          "possession_text": "MICH 34",
+          "play_type": "Timeout",
+          "description": "Timeout Michigan, clock 00:03",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434102999603",
+          "quarter": 2,
+          "clock": "0:03",
+          "clock_seconds": 3,
+          "down": 3,
+          "distance": 9,
+          "yard_line": 41,
+          "possession_text": "MICH 41",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Cade Stover for 7 yds to the MICH 34",
+          "scoring_play": false,
+          "yards_gained": 7,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 9,
+          "id": "401520434102999901",
+          "quarter": 2,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 4,
+          "distance": 2,
+          "yard_line": 34,
+          "possession_text": "MICH 34",
+          "play_type": "Field Goal Missed",
+          "description": "Jayden Fielding 52 yd FG MISSED",
+          "scoring_play": false,
+          "yards_gained": 52,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 10,
+          "id": "401520434102999903",
+          "quarter": 2,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 0,
+          "distance": 2,
+          "yard_line": 34,
+          "possession_text": "",
+          "play_type": "End of Half",
+          "description": "End of 2nd Quarter",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "MISSED FG",
+      "yards": 64,
+      "play_count": 8
+    },
+    {
+      "drive_id": "40152043412",
+      "drive_number": 12,
+      "team": "Michigan Wolverines",
+      "start_time": "14:53",
+      "start_quarter": 3,
+      "end_time": "11:43",
+      "end_quarter": 3,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434103854601",
+          "quarter": 3,
+          "clock": "14:53",
+          "clock_seconds": 893,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 65,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Jayden Fielding kickoff for 59 yds",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434103854603",
+          "quarter": 3,
+          "clock": "14:53",
+          "clock_seconds": 893,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 22,
+          "possession_text": "MICH 22",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Colston Loveland for 21 yds to the MICH 43 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 21,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434103854604",
+          "quarter": 3,
+          "clock": "14:53",
+          "clock_seconds": 893,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 43,
+          "possession_text": "MICH 43",
+          "play_type": "Rush",
+          "description": "Alex Orji run for 20 yds to the OSU 37 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 20,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434103854605",
+          "quarter": 3,
+          "clock": "14:53",
+          "clock_seconds": 893,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 63,
+          "possession_text": "OSU 37",
+          "play_type": "Rush",
+          "description": "Alex Orji run for 2 yds to the OSU 35",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434103854606",
+          "quarter": 3,
+          "clock": "14:53",
+          "clock_seconds": 893,
+          "down": 2,
+          "distance": 8,
+          "yard_line": 65,
+          "possession_text": "OSU 35",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 3 yds to the OSU 32",
+          "scoring_play": false,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434103854607",
+          "quarter": 3,
+          "clock": "14:53",
+          "clock_seconds": 893,
+          "down": 3,
+          "distance": 5,
+          "yard_line": 68,
+          "possession_text": "OSU 32",
+          "play_type": "Pass Incompletion",
+          "description": "J.J. McCarthy pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434103885601",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 4,
+          "distance": 5,
+          "yard_line": 68,
+          "possession_text": "OSU 32",
+          "play_type": "Field Goal Good",
+          "description": "James Turner 50 yd FG GOOD",
+          "scoring_play": true,
+          "yards_gained": 50,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "FG",
+      "yards": 46,
+      "play_count": 6
+    },
+    {
+      "drive_id": "40152043413",
+      "drive_number": 13,
+      "team": "Ohio State Buckeyes",
+      "start_time": "11:43",
+      "start_quarter": 3,
+      "end_time": "5:35",
+      "end_quarter": 3,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434103885602",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 35,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Tommy Doman kickoff for 65 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434103885604",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 75,
+          "possession_text": "OSU 25",
+          "play_type": "Sack",
+          "description": "Kyle McCord sacked by Mason Graham and Xavier Johnson for a loss of 3 yards to the OSU 22",
+          "scoring_play": false,
+          "yards_gained": -3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434103885605",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 2,
+          "distance": 13,
+          "yard_line": 78,
+          "possession_text": "OSU 22",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Marvin Harrison Jr. for 14 yds to the OSU 36 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 14,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434103885606",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 64,
+          "possession_text": "OSU 36",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 3 yds to the OSU 39",
+          "scoring_play": false,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434103885607",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 2,
+          "distance": 7,
+          "yard_line": 61,
+          "possession_text": "OSU 39",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Emeka Egbuka for 15 yds to the MICH 46 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 15,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434103885608",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 46,
+          "possession_text": "MICH 46",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 4 yds to the MICH 42",
+          "scoring_play": false,
+          "yards_gained": 4,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434103885609",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 2,
+          "distance": 6,
+          "yard_line": 42,
+          "possession_text": "MICH 42",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 5 yds to the MICH 37",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434103885610",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 3,
+          "distance": 1,
+          "yard_line": 37,
+          "possession_text": "MICH 37",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 3 yds to the MICH 34 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 9,
+          "id": "401520434103885611",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 34,
+          "possession_text": "MICH 34",
+          "play_type": "Rush",
+          "description": "Chip Trayanum run for 12 yds to the MICH 22 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 12,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 10,
+          "id": "401520434103885612",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 22,
+          "possession_text": "MICH 22",
+          "play_type": "Rush",
+          "description": "Chip Trayanum run for 6 yds to the MICH 16",
+          "scoring_play": false,
+          "yards_gained": 6,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 11,
+          "id": "401520434103885613",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 2,
+          "distance": 4,
+          "yard_line": 16,
+          "possession_text": "MICH 16",
+          "play_type": "Rush",
+          "description": "Chip Trayanum run for 5 yds to the MICH 11 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 12,
+          "id": "401520434103885614",
+          "quarter": 3,
+          "clock": "11:43",
+          "clock_seconds": 703,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 11,
+          "possession_text": "MICH 11",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 8 yds to the MICH 3",
+          "scoring_play": false,
+          "yards_gained": 8,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 13,
+          "id": "401520434103946401",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 2,
+          "distance": 2,
+          "yard_line": 3,
+          "possession_text": "MICH 3",
+          "play_type": "Rushing Touchdown",
+          "description": "TreVeyon Henderson run for 3 yds for a TD (Jayden Fielding KICK)",
+          "scoring_play": true,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "TD",
+      "yards": 75,
+      "play_count": 12
+    },
+    {
+      "drive_id": "40152043414",
+      "drive_number": 14,
+      "team": "Michigan Wolverines",
+      "start_time": "5:35",
+      "start_quarter": 3,
+      "end_time": "1:55",
+      "end_quarter": 3,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434103946403",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 65,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Jayden Fielding kickoff for 65 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434103946405",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 25,
+          "possession_text": "MICH 25",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 5 yds to the MICH 30",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434103946406",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 2,
+          "distance": 5,
+          "yard_line": 30,
+          "possession_text": "MICH 30",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Colston Loveland for 10 yds to the MICH 40 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 10,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434103946407",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 40,
+          "possession_text": "MICH 40",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 4 yds to the MICH 44",
+          "scoring_play": false,
+          "yards_gained": 4,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434103946408",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 2,
+          "distance": 6,
+          "yard_line": 44,
+          "possession_text": "MICH 44",
+          "play_type": "Rush",
+          "description": "J.J. McCarthy run for 15 yds to the OSU 41 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 15,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434103946409",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 59,
+          "possession_text": "OSU 41",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 1 yd to the OSU 40",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434103946410",
+          "quarter": 3,
+          "clock": "5:35",
+          "clock_seconds": 335,
+          "down": 2,
+          "distance": 9,
+          "yard_line": 60,
+          "possession_text": "OSU 40",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to AJ Barner for 18 yds to the OSU 22 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 18,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434103984401",
+          "quarter": 3,
+          "clock": "1:55",
+          "clock_seconds": 115,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 78,
+          "possession_text": "OSU 22",
+          "play_type": "Rushing Touchdown",
+          "description": "Blake Corum run for 22 yds for a TD (James Turner KICK)",
+          "scoring_play": true,
+          "yards_gained": 22,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "TD",
+      "yards": 75,
+      "play_count": 7
+    },
+    {
+      "drive_id": "40152043415",
+      "drive_number": 15,
+      "team": "Ohio State Buckeyes",
+      "start_time": "1:55",
+      "start_quarter": 3,
+      "end_time": "0:57",
+      "end_quarter": 3,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434103984403",
+          "quarter": 3,
+          "clock": "1:55",
+          "clock_seconds": 115,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 35,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Tommy Doman kickoff for 65 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434103984405",
+          "quarter": 3,
+          "clock": "1:55",
+          "clock_seconds": 115,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 75,
+          "possession_text": "OSU 25",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 1 yd to the OSU 26",
+          "scoring_play": false,
+          "yards_gained": 1,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434103984406",
+          "quarter": 3,
+          "clock": "1:55",
+          "clock_seconds": 115,
+          "down": 2,
+          "distance": 9,
+          "yard_line": 74,
+          "possession_text": "OSU 26",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434103984407",
+          "quarter": 3,
+          "clock": "1:55",
+          "clock_seconds": 115,
+          "down": 3,
+          "distance": 9,
+          "yard_line": 74,
+          "possession_text": "OSU 26",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434103994202",
+          "quarter": 3,
+          "clock": "0:57",
+          "clock_seconds": 57,
+          "down": 4,
+          "distance": 9,
+          "yard_line": 74,
+          "possession_text": "OSU 26",
+          "play_type": "Punt",
+          "description": "Jesse Mirco punt for 43 yds, downed at the MICH 36",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "PUNT",
+      "yards": 1,
+      "play_count": 3
+    },
+    {
+      "drive_id": "40152043416",
+      "drive_number": 16,
+      "team": "Michigan Wolverines",
+      "start_time": "0:57",
+      "start_quarter": 3,
+      "end_time": "11:57",
+      "end_quarter": 4,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434103994204",
+          "quarter": 3,
+          "clock": "0:57",
+          "clock_seconds": 57,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 36,
+          "possession_text": "MICH 36",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 5 yds to the MICH 41",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434103999901",
+          "quarter": 3,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 2,
+          "distance": 5,
+          "yard_line": 41,
+          "possession_text": "MICH 41",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Roman Wilson for 5 yds to the MICH 46 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434103999902",
+          "quarter": 3,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 0,
+          "distance": 5,
+          "yard_line": 46,
+          "possession_text": "",
+          "play_type": "End Period",
+          "description": "End of 3rd Quarter",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434104849902",
+          "quarter": 4,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 46,
+          "possession_text": "MICH 46",
+          "play_type": "Pass Reception",
+          "description": "Donovan Edwards pass complete to Colston Loveland for 34 yds to the OSU 20 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 34,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434104849904",
+          "quarter": 4,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 80,
+          "possession_text": "OSU 20",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 2 yds to the OSU 18",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434104849906",
+          "quarter": 4,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 2,
+          "distance": 8,
+          "yard_line": 82,
+          "possession_text": "OSU 18",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 3 yds to the OSU 15",
+          "scoring_play": false,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434104849908",
+          "quarter": 4,
+          "clock": "15:00",
+          "clock_seconds": 900,
+          "down": 3,
+          "distance": 5,
+          "yard_line": 85,
+          "possession_text": "OSU 15",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Semaj Morgan for a loss of 5 yards to the OSU 20",
+          "scoring_play": false,
+          "yards_gained": -5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434104884201",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 4,
+          "distance": 10,
+          "yard_line": 80,
+          "possession_text": "OSU 20",
+          "play_type": "Field Goal Good",
+          "description": "James Turner 38 yd FG GOOD",
+          "scoring_play": true,
+          "yards_gained": 38,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "FG",
+      "yards": 44,
+      "play_count": 7
+    },
+    {
+      "drive_id": "40152043417",
+      "drive_number": 17,
+      "team": "Ohio State Buckeyes",
+      "start_time": "11:57",
+      "start_quarter": 4,
+      "end_time": "8:05",
+      "end_quarter": 4,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434104884202",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 35,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Tommy Doman kickoff for 57 yds",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434104884204",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 65,
+          "possession_text": "OSU 35",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 5 yds to the OSU 40",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434104884205",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 2,
+          "distance": 5,
+          "yard_line": 60,
+          "possession_text": "OSU 40",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 7 yds to the OSU 47 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 7,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434104884206",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 53,
+          "possession_text": "OSU 47",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Julian Fleming for 28 yds to the MICH 25 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 28,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434104884207",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 25,
+          "possession_text": "MICH 25",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434104884208",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 25,
+          "possession_text": "MICH 25",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for 2 yds to the MICH 23",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434104884209",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 3,
+          "distance": 8,
+          "yard_line": 23,
+          "possession_text": "MICH 23",
+          "play_type": "Rush",
+          "description": "Xavier Johnson run for 9 yds to the MICH 14 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 9,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434104884210",
+          "quarter": 4,
+          "clock": "11:57",
+          "clock_seconds": 717,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 14,
+          "possession_text": "MICH 14",
+          "play_type": "Rush",
+          "description": "TreVeyon Henderson run for no gain to the MICH 14",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 9,
+          "id": "401520434104919401",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 14,
+          "possession_text": "MICH 14",
+          "play_type": "Passing Touchdown",
+          "description": "Kyle McCord pass complete to Marvin Harrison Jr. for 14 yds for a TD (Jayden Fielding KICK)",
+          "scoring_play": true,
+          "yards_gained": 14,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "TD",
+      "yards": 65,
+      "play_count": 8
+    },
+    {
+      "drive_id": "40152043418",
+      "drive_number": 18,
+      "team": "Michigan Wolverines",
+      "start_time": "8:05",
+      "start_quarter": 4,
+      "end_time": "1:05",
+      "end_quarter": 4,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434104919403",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 65,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Jayden Fielding kickoff for 65 yds for a touchback",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434104919405",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 25,
+          "possession_text": "MICH 25",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Cornelius Johnson for 6 yds to the MICH 31",
+          "scoring_play": false,
+          "yards_gained": 6,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434104919406",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 2,
+          "distance": 4,
+          "yard_line": 31,
+          "possession_text": "MICH 31",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 2 yds to the MICH 33",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434104919407",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 3,
+          "distance": 2,
+          "yard_line": 33,
+          "possession_text": "MICH 33",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Cornelius Johnson for 3 yds to the MICH 36 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 3,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434104919408",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 36,
+          "possession_text": "MICH 36",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 6 yds to the MICH 42",
+          "scoring_play": false,
+          "yards_gained": 6,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 6,
+          "id": "401520434104919409",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 2,
+          "distance": 4,
+          "yard_line": 42,
+          "possession_text": "MICH 42",
+          "play_type": "Rush",
+          "description": "Donovan Edwards run for 6 yds to the MICH 48 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 6,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 7,
+          "id": "401520434104919410",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 48,
+          "possession_text": "MICH 48",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 4 yds to the OSU 48",
+          "scoring_play": false,
+          "yards_gained": 4,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 8,
+          "id": "401520434104919411",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 2,
+          "distance": 6,
+          "yard_line": 52,
+          "possession_text": "OSU 48",
+          "play_type": "Pass Reception",
+          "description": "J.J. McCarthy pass complete to Cornelius Johnson for 5 yds to the OSU 43",
+          "scoring_play": false,
+          "yards_gained": 5,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 9,
+          "id": "401520434104919412",
+          "quarter": 4,
+          "clock": "8:05",
+          "clock_seconds": 485,
+          "down": 3,
+          "distance": 1,
+          "yard_line": 57,
+          "possession_text": "OSU 43",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 4 yds to the OSU 39 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 4,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 10,
+          "id": "401520434104979201",
+          "quarter": 4,
+          "clock": "2:07",
+          "clock_seconds": 127,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 75,
+          "possession_text": "OSU 25",
+          "play_type": "Timeout",
+          "description": "Timeout Ohio State, clock 02:07",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 11,
+          "id": "401520434104979202",
+          "quarter": 4,
+          "clock": "2:07",
+          "clock_seconds": 127,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 61,
+          "possession_text": "OSU 39",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 14 yds to the OSU 25 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 14,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 12,
+          "id": "401520434104979203",
+          "quarter": 4,
+          "clock": "2:07",
+          "clock_seconds": 127,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 75,
+          "possession_text": "OSU 25",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 2 yds to the OSU 23",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 13,
+          "id": "401520434104979601",
+          "quarter": 4,
+          "clock": "2:03",
+          "clock_seconds": 123,
+          "down": 2,
+          "distance": 8,
+          "yard_line": 77,
+          "possession_text": "OSU 23",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 2 yds to the OSU 21",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 14,
+          "id": "401520434104979602",
+          "quarter": 4,
+          "clock": "2:03",
+          "clock_seconds": 123,
+          "down": 3,
+          "distance": 6,
+          "yard_line": 79,
+          "possession_text": "OSU 21",
+          "play_type": "Timeout",
+          "description": "Timeout Ohio State, clock 02:03",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 15,
+          "id": "401520434104988901",
+          "quarter": 4,
+          "clock": "1:10",
+          "clock_seconds": 70,
+          "down": 3,
+          "distance": 6,
+          "yard_line": 79,
+          "possession_text": "OSU 21",
+          "play_type": "Rush",
+          "description": "Blake Corum run for 2 yds to the OSU 19",
+          "scoring_play": false,
+          "yards_gained": 2,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 16,
+          "id": "401520434104988902",
+          "quarter": 4,
+          "clock": "1:10",
+          "clock_seconds": 70,
+          "down": 4,
+          "distance": 4,
+          "yard_line": 81,
+          "possession_text": "OSU 19",
+          "play_type": "Timeout",
+          "description": "Timeout Michigan, clock 01:10",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 17,
+          "id": "401520434104989401",
+          "quarter": 4,
+          "clock": "1:05",
+          "clock_seconds": 65,
+          "down": 4,
+          "distance": 4,
+          "yard_line": 81,
+          "possession_text": "OSU 19",
+          "play_type": "Field Goal Good",
+          "description": "James Turner 37 yd FG GOOD",
+          "scoring_play": true,
+          "yards_gained": 37,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "FG",
+      "yards": 56,
+      "play_count": 13
+    },
+    {
+      "drive_id": "40152043419",
+      "drive_number": 19,
+      "team": "Ohio State Buckeyes",
+      "start_time": "1:00",
+      "start_quarter": 4,
+      "end_time": "0:25",
+      "end_quarter": 4,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434104989901",
+          "quarter": 4,
+          "clock": "1:00",
+          "clock_seconds": 60,
+          "down": 0,
+          "distance": 0,
+          "yard_line": 35,
+          "possession_text": "",
+          "play_type": "Kickoff",
+          "description": "Tommy Doman kickoff for 61 yds",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434104989903",
+          "quarter": 4,
+          "clock": "1:00",
+          "clock_seconds": 60,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 81,
+          "possession_text": "OSU 19",
+          "play_type": "Pass Incompletion",
+          "description": "Kyle McCord pass incomplete",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 3,
+          "id": "401520434104989904",
+          "quarter": 4,
+          "clock": "1:00",
+          "clock_seconds": 60,
+          "down": 2,
+          "distance": 10,
+          "yard_line": 81,
+          "possession_text": "OSU 19",
+          "play_type": "Pass Reception",
+          "description": "Kyle McCord pass complete to Marvin Harrison Jr. for 22 yds to the OSU 41 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 22,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 4,
+          "id": "401520434104989905",
+          "quarter": 4,
+          "clock": "1:00",
+          "clock_seconds": 60,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 59,
+          "possession_text": "OSU 41",
+          "play_type": "Fumble Recovery (Own)",
+          "description": "Kyle McCord pass complete to Julian Fleming for 21 yds Julian Fleming fumbled, recovered by OSU Emeka Egbuka for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 21,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 5,
+          "id": "401520434104997401",
+          "quarter": 4,
+          "clock": "0:25",
+          "clock_seconds": 25,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 37,
+          "possession_text": "MICH 37",
+          "play_type": "Penalty",
+          "description": "Michigan Penalty, Unsportsmanlike Conduct (Jaylen Harrell) to the MICH 11 for a 1ST down",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "INT",
+      "yards": 44,
+      "play_count": 4
+    },
+    {
+      "drive_id": "40152043420",
+      "drive_number": 20,
+      "team": "Michigan Wolverines",
+      "start_time": "0:25",
+      "start_quarter": 4,
+      "end_time": "0:00",
+      "end_quarter": 4,
+      "plays": [
+        {
+          "sequence": 1,
+          "id": "401520434104999903",
+          "quarter": 4,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 0,
+          "distance": 21,
+          "yard_line": 9,
+          "possession_text": "",
+          "play_type": "End of Game",
+          "description": "End of 4th Quarter",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        },
+        {
+          "sequence": 2,
+          "id": "401520434104999905",
+          "quarter": 4,
+          "clock": "0:00",
+          "clock_seconds": 0,
+          "down": 1,
+          "distance": 10,
+          "yard_line": 11,
+          "possession_text": "MICH 11",
+          "play_type": "Rush",
+          "description": "[NHSG] Kneel down by MCCARTHY, J.J. at MIC9 (team loss of 2), clock 00:00.",
+          "scoring_play": false,
+          "yards_gained": 0,
+          "score_after": {
+            "home": 0,
+            "away": 0
+          },
+          "players_involved": []
+        }
+      ],
+      "result": "END OF 4TH QUARTER",
+      "yards": -2,
+      "play_count": 1
+    }
+  ],
+  "timeline_index": {
+    "Q1_15:00": {
+      "drive_id": "4015204341",
+      "play_id": "401520434101849911",
+      "sequence": 4,
+      "description": "Kyle McCord pass incomplete",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_13:53": {
+      "drive_id": "4015204342",
+      "play_id": "401520434101864605",
+      "sequence": 3,
+      "description": "J.J. McCarthy pass complete to Donovan Edwards for no gain to the MICH 40",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_12:34": {
+      "drive_id": "4015204343",
+      "play_id": "401520434101876507",
+      "sequence": 5,
+      "description": "Kyle McCord pass complete to Xavier Johnson for 9 yds to the OSU 46",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_9:37": {
+      "drive_id": "4015204344",
+      "play_id": "401520434101906205",
+      "sequence": 3,
+      "description": "J.J. McCarthy run for 2 yds to the MICH 29",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_7:41": {
+      "drive_id": "4015204344",
+      "play_id": "401520434101925801",
+      "sequence": 4,
+      "description": "Tommy Doman punt for 71 yds for a touchback",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_7:32": {
+      "drive_id": "4015204346",
+      "play_id": "401520434101926705",
+      "sequence": 3,
+      "description": "Blake Corum run for no gain to the OSU 1",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_5:36": {
+      "drive_id": "4015204347",
+      "play_id": "401520434101946310",
+      "sequence": 7,
+      "description": "TreVeyon Henderson run for 3 yds to the MICH 24",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_2:21": {
+      "drive_id": "4015204347",
+      "play_id": "401520434101977803",
+      "sequence": 10,
+      "description": "Kyle McCord pass incomplete",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_2:13": {
+      "drive_id": "4015204348",
+      "play_id": "401520434101978605",
+      "sequence": 3,
+      "description": "Donovan Edwards run for 2 yds to the MICH 36 for a 1ST down",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_0:28": {
+      "drive_id": "4015204348",
+      "play_id": "401520434101997103",
+      "sequence": 6,
+      "description": "J.J. McCarthy pass incomplete",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q1_0:00": {
+      "drive_id": "4015204348",
+      "play_id": "401520434101999902",
+      "sequence": 8,
+      "description": "End of 1st Quarter",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q2_14:21": {
+      "drive_id": "4015204348",
+      "play_id": "401520434102857809",
+      "sequence": 17,
+      "description": "J.J. McCarthy pass incomplete",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q2_10:22": {
+      "drive_id": "4015204348",
+      "play_id": "401520434102897701",
+      "sequence": 18,
+      "description": "J.J. McCarthy pass complete to Roman Wilson for 22 yds for a TD (James Turner KICK)",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q2_10:17": {
+      "drive_id": "4015204349",
+      "play_id": "401520434102898210",
+      "sequence": 7,
+      "description": "Chip Trayanum run for 4 yds to the MICH 3",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q2_6:27": {
+      "drive_id": "40152043410",
+      "play_id": "401520434102937209",
+      "sequence": 6,
+      "description": "J.J. McCarthy sacked by Jack Sawyer for a loss of 5 yards to the MICH 49",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q2_3:23": {
+      "drive_id": "40152043411",
+      "play_id": "401520434102967608",
+      "sequence": 6,
+      "description": "Kyle McCord pass complete to TreVeyon Henderson for 1 yd to the MICH 41",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q2_0:03": {
+      "drive_id": "40152043411",
+      "play_id": "401520434102999603",
+      "sequence": 8,
+      "description": "Kyle McCord pass complete to Cade Stover for 7 yds to the MICH 34",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q2_0:00": {
+      "drive_id": "40152043411",
+      "play_id": "401520434102999903",
+      "sequence": 10,
+      "description": "End of 2nd Quarter",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q3_14:53": {
+      "drive_id": "40152043412",
+      "play_id": "401520434103854607",
+      "sequence": 6,
+      "description": "J.J. McCarthy pass incomplete",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q3_11:43": {
+      "drive_id": "40152043413",
+      "play_id": "401520434103885614",
+      "sequence": 12,
+      "description": "TreVeyon Henderson run for 8 yds to the MICH 3",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q3_5:35": {
+      "drive_id": "40152043414",
+      "play_id": "401520434103946410",
+      "sequence": 7,
+      "description": "J.J. McCarthy pass complete to AJ Barner for 18 yds to the OSU 22 for a 1ST down",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q3_1:55": {
+      "drive_id": "40152043415",
+      "play_id": "401520434103984407",
+      "sequence": 4,
+      "description": "Kyle McCord pass incomplete",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q3_0:57": {
+      "drive_id": "40152043416",
+      "play_id": "401520434103994204",
+      "sequence": 1,
+      "description": "Donovan Edwards run for 5 yds to the MICH 41",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q3_0:00": {
+      "drive_id": "40152043416",
+      "play_id": "401520434103999902",
+      "sequence": 3,
+      "description": "End of 3rd Quarter",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_15:00": {
+      "drive_id": "40152043416",
+      "play_id": "401520434104849908",
+      "sequence": 7,
+      "description": "J.J. McCarthy pass complete to Semaj Morgan for a loss of 5 yards to the OSU 20",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_11:57": {
+      "drive_id": "40152043417",
+      "play_id": "401520434104884210",
+      "sequence": 8,
+      "description": "TreVeyon Henderson run for no gain to the MICH 14",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_8:05": {
+      "drive_id": "40152043418",
+      "play_id": "401520434104919412",
+      "sequence": 9,
+      "description": "Blake Corum run for 4 yds to the OSU 39 for a 1ST down",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_2:07": {
+      "drive_id": "40152043418",
+      "play_id": "401520434104979203",
+      "sequence": 12,
+      "description": "Blake Corum run for 2 yds to the OSU 23",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_2:03": {
+      "drive_id": "40152043418",
+      "play_id": "401520434104979602",
+      "sequence": 14,
+      "description": "Timeout Ohio State, clock 02:03",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_1:10": {
+      "drive_id": "40152043418",
+      "play_id": "401520434104988902",
+      "sequence": 16,
+      "description": "Timeout Michigan, clock 01:10",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_1:05": {
+      "drive_id": "40152043418",
+      "play_id": "401520434104989401",
+      "sequence": 17,
+      "description": "James Turner 37 yd FG GOOD",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_1:00": {
+      "drive_id": "40152043419",
+      "play_id": "401520434104989905",
+      "sequence": 4,
+      "description": "Kyle McCord pass complete to Julian Fleming for 21 yds Julian Fleming fumbled, recovered by OSU Emeka Egbuka for a 1ST down",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_0:25": {
+      "drive_id": "40152043419",
+      "play_id": "401520434104997401",
+      "sequence": 5,
+      "description": "Michigan Penalty, Unsportsmanlike Conduct (Jaylen Harrell) to the MICH 11 for a 1ST down",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    },
+    "Q4_0:00": {
+      "drive_id": "40152043420",
+      "play_id": "401520434104999905",
+      "sequence": 2,
+      "description": "[NHSG] Kneel down by MCCARTHY, J.J. at MIC9 (team loss of 2), clock 00:00.",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "players": []
+    }
+  },
+  "scoring_plays": [
+    {
+      "sequence": 4,
+      "id": "401520434101946301",
+      "quarter": 1,
+      "clock": "5:36",
+      "clock_seconds": 336,
+      "down": 4,
+      "distance": 1,
+      "yard_line": 99,
+      "possession_text": "OSU 1",
+      "play_type": "Rushing Touchdown",
+      "description": "Blake Corum run for 1 yd for a TD (James Turner KICK)",
+      "scoring_play": true,
+      "yards_gained": 1,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 6,
+      "drive_team": "Michigan Wolverines"
+    },
+    {
+      "sequence": 11,
+      "id": "401520434101978601",
+      "quarter": 1,
+      "clock": "2:13",
+      "clock_seconds": 133,
+      "down": 4,
+      "distance": 7,
+      "yard_line": 24,
+      "possession_text": "MICH 24",
+      "play_type": "Field Goal Good",
+      "description": "Jayden Fielding 43 yd FG GOOD",
+      "scoring_play": true,
+      "yards_gained": 43,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 7,
+      "drive_team": "Ohio State Buckeyes"
+    },
+    {
+      "sequence": 18,
+      "id": "401520434102897701",
+      "quarter": 2,
+      "clock": "10:22",
+      "clock_seconds": 622,
+      "down": 3,
+      "distance": 10,
+      "yard_line": 78,
+      "possession_text": "OSU 22",
+      "play_type": "Passing Touchdown",
+      "description": "J.J. McCarthy pass complete to Roman Wilson for 22 yds for a TD (James Turner KICK)",
+      "scoring_play": true,
+      "yards_gained": 22,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 8,
+      "drive_team": "Michigan Wolverines"
+    },
+    {
+      "sequence": 8,
+      "id": "401520434102937201",
+      "quarter": 2,
+      "clock": "6:27",
+      "clock_seconds": 387,
+      "down": 2,
+      "distance": 3,
+      "yard_line": 3,
+      "possession_text": "MICH 3",
+      "play_type": "Passing Touchdown",
+      "description": "Kyle McCord pass complete to Emeka Egbuka for 3 yds for a TD (Jayden Fielding KICK)",
+      "scoring_play": true,
+      "yards_gained": 3,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 9,
+      "drive_team": "Ohio State Buckeyes"
+    },
+    {
+      "sequence": 7,
+      "id": "401520434103885601",
+      "quarter": 3,
+      "clock": "11:43",
+      "clock_seconds": 703,
+      "down": 4,
+      "distance": 5,
+      "yard_line": 68,
+      "possession_text": "OSU 32",
+      "play_type": "Field Goal Good",
+      "description": "James Turner 50 yd FG GOOD",
+      "scoring_play": true,
+      "yards_gained": 50,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 12,
+      "drive_team": "Michigan Wolverines"
+    },
+    {
+      "sequence": 13,
+      "id": "401520434103946401",
+      "quarter": 3,
+      "clock": "5:35",
+      "clock_seconds": 335,
+      "down": 2,
+      "distance": 2,
+      "yard_line": 3,
+      "possession_text": "MICH 3",
+      "play_type": "Rushing Touchdown",
+      "description": "TreVeyon Henderson run for 3 yds for a TD (Jayden Fielding KICK)",
+      "scoring_play": true,
+      "yards_gained": 3,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 13,
+      "drive_team": "Ohio State Buckeyes"
+    },
+    {
+      "sequence": 8,
+      "id": "401520434103984401",
+      "quarter": 3,
+      "clock": "1:55",
+      "clock_seconds": 115,
+      "down": 1,
+      "distance": 10,
+      "yard_line": 78,
+      "possession_text": "OSU 22",
+      "play_type": "Rushing Touchdown",
+      "description": "Blake Corum run for 22 yds for a TD (James Turner KICK)",
+      "scoring_play": true,
+      "yards_gained": 22,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 14,
+      "drive_team": "Michigan Wolverines"
+    },
+    {
+      "sequence": 8,
+      "id": "401520434104884201",
+      "quarter": 4,
+      "clock": "11:57",
+      "clock_seconds": 717,
+      "down": 4,
+      "distance": 10,
+      "yard_line": 80,
+      "possession_text": "OSU 20",
+      "play_type": "Field Goal Good",
+      "description": "James Turner 38 yd FG GOOD",
+      "scoring_play": true,
+      "yards_gained": 38,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 16,
+      "drive_team": "Michigan Wolverines"
+    },
+    {
+      "sequence": 9,
+      "id": "401520434104919401",
+      "quarter": 4,
+      "clock": "8:05",
+      "clock_seconds": 485,
+      "down": 2,
+      "distance": 10,
+      "yard_line": 14,
+      "possession_text": "MICH 14",
+      "play_type": "Passing Touchdown",
+      "description": "Kyle McCord pass complete to Marvin Harrison Jr. for 14 yds for a TD (Jayden Fielding KICK)",
+      "scoring_play": true,
+      "yards_gained": 14,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 17,
+      "drive_team": "Ohio State Buckeyes"
+    },
+    {
+      "sequence": 17,
+      "id": "401520434104989401",
+      "quarter": 4,
+      "clock": "1:05",
+      "clock_seconds": 65,
+      "down": 4,
+      "distance": 4,
+      "yard_line": 81,
+      "possession_text": "OSU 19",
+      "play_type": "Field Goal Good",
+      "description": "James Turner 37 yd FG GOOD",
+      "scoring_play": true,
+      "yards_gained": 37,
+      "score_after": {
+        "home": 0,
+        "away": 0
+      },
+      "players_involved": [],
+      "drive_number": 18,
+      "drive_team": "Michigan Wolverines"
+    }
+  ],
+  "total_plays": 152,
+  "processed_at": "2025-10-25T16:55:52.574411",
+  "raw_data_keys": [
+    "boxscore",
+    "format",
+    "gameInfo",
+    "drives",
+    "leaders",
+    "broadcasts",
+    "pickcenter",
+    "againstTheSpread",
+    "odds",
+    "header",
+    "scoringPlays",
+    "news",
+    "winprobability",
+    "article",
+    "videos",
+    "wallclockAvailable",
+    "meta",
+    "standings"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "games": {
+    "401520434": {
+      "game_id": "401520434",
+      "teams": {
+        "home": {
+          "name": "Michigan Wolverines",
+          "score": 30,
+          "abbreviation": "MICH"
+        },
+        "away": {
+          "name": "Ohio State Buckeyes",
+          "score": 24,
+          "abbreviation": "OSU"
+        }
+      },
+      "final_score": {
+        "home": 30,
+        "away": 24
+      },
+      "total_plays": 152,
+      "venue": "Unknown",
+      "stored_at": "2025-10-25T17:35:21.480169",
+      "has_raw_data": true,
+      "has_processed_data": true,
+      "search_hash": "af7898b26f84892e7c522bb4d7b2bb81"
+    }
+  },
+  "last_updated": "2025-10-25T17:35:21.480176"
+}

@@ -1,0 +1,208 @@
+{
+  "team": "Ohio State",
+  "year": 2023,
+  "colors": {
+    "primary": "scarlet red",
+    "secondary": "gray",
+    "helmet_description": "silver helmet with red stripe and buckeye leaf stickers",
+    "home_jersey": "scarlet red with white numbers",
+    "away_jersey": "white with red numbers",
+    "pants": "gray"
+  },
+  "players": {
+    "1": {
+      "name": "Kyle McCord",
+      "position": "QB",
+      "class": "Sophomore",
+      "height": "6-3",
+      "weight": "215",
+      "hometown": "Philadelphia, PA",
+      "stats_2023": {
+        "passing_yards": 3170,
+        "passing_tds": 24,
+        "interceptions": 6,
+        "rushing_yards": -23,
+        "completion_pct": 65.8,
+        "games": 13
+      },
+      "key_attributes": ["strong arm", "pocket passer", "developing leader"]
+    },
+    "2": {
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "class": "Junior",
+      "height": "6-4",
+      "weight": "205",
+      "hometown": "Philadelphia, PA",
+      "stats_2023": {
+        "receptions": 67,
+        "receiving_yards": 1211,
+        "receiving_tds": 14,
+        "games": 13
+      },
+      "key_attributes": ["elite route runner", "contested catches", "Heisman finalist"]
+    },
+    "3": {
+      "name": "Miyan Williams",
+      "position": "RB", 
+      "class": "Junior",
+      "height": "5-8",
+      "weight": "225",
+      "hometown": "Cincinnati, OH",
+      "stats_2023": {
+        "rushing_yards": 189,
+        "rushing_tds": 5,
+        "receptions": 4,
+        "receiving_yards": 25,
+        "games": 8
+      },
+      "key_attributes": ["power runner", "short yardage specialist", "injury concerns"]
+    },
+    "4": {
+      "name": "Emeka Egbuka", 
+      "position": "WR",
+      "class": "Junior",
+      "height": "6-1",
+      "weight": "205",
+      "hometown": "Steilacoom, WA",
+      "stats_2023": {
+        "receptions": 41,
+        "receiving_yards": 515,
+        "receiving_tds": 10,
+        "games": 13
+      },
+      "key_attributes": ["versatility", "red zone threat", "clutch performer"]
+    },
+    "5": {
+      "name": "Carnell Tate",
+      "position": "WR",
+      "class": "Freshman",
+      "height": "6-2",
+      "weight": "185", 
+      "hometown": "Chicago, IL",
+      "stats_2023": {
+        "receptions": 25,
+        "receiving_yards": 318,
+        "receiving_tds": 6,
+        "games": 13
+      },
+      "key_attributes": ["speed", "deep threat", "rookie emergence"]
+    },
+    "7": {
+      "name": "Chip Trayanum",
+      "position": "RB",
+      "class": "Senior",
+      "height": "6-0",
+      "weight": "225",
+      "hometown": "Phoenix, AZ",
+      "stats_2023": {
+        "rushing_yards": 301,
+        "rushing_tds": 6,
+        "receptions": 8,
+        "receiving_yards": 73,
+        "games": 13
+      },
+      "key_attributes": ["veteran presence", "goal line back", "Arizona State transfer"]
+    },
+    "8": {
+      "name": "Cody Simon",
+      "position": "LB",
+      "class": "Senior",
+      "height": "6-2",
+      "weight": "233",
+      "hometown": "Olney, MD",
+      "stats_2023": {
+        "tackles": 108,
+        "sacks": 2.5,
+        "tackles_for_loss": 9.5,
+        "interceptions": 1,
+        "games": 13
+      },
+      "key_attributes": ["team captain", "run stopper", "leadership"]
+    },
+    "9": {
+      "name": "Julian Fleming",
+      "position": "WR",
+      "class": "Senior",
+      "height": "6-2",
+      "weight": "205",
+      "hometown": "Catawissa, PA",
+      "stats_2023": {
+        "receptions": 22,
+        "receiving_yards": 309,
+        "receiving_tds": 3,
+        "games": 13
+      },
+      "key_attributes": ["veteran receiver", "size", "injury recovery"]
+    },
+    "11": {
+      "name": "Xavier Johnson",
+      "position": "WR/KR",
+      "class": "Senior",
+      "height": "5-11",
+      "weight": "190",
+      "hometown": "Fort Lauderdale, FL",
+      "stats_2023": {
+        "receptions": 17,
+        "receiving_yards": 186,
+        "receiving_tds": 2,
+        "kick_return_yards": 567,
+        "games": 13
+      },
+      "key_attributes": ["return specialist", "speed", "special teams ace"]
+    },
+    "17": {
+      "name": "Lathan Ransom",
+      "position": "S",
+      "class": "Senior", 
+      "height": "6-1",
+      "weight": "205",
+      "hometown": "Salinas, CA",
+      "stats_2023": {
+        "tackles": 67,
+        "interceptions": 2,
+        "pass_breakups": 7,
+        "tackles_for_loss": 4,
+        "games": 13
+      },
+      "key_attributes": ["team captain", "coverage safety", "veteran leadership"]
+    },
+    "32": {
+      "name": "TreVeyon Henderson",
+      "position": "RB",
+      "class": "Junior",
+      "height": "5-10",
+      "weight": "215",
+      "hometown": "Hopewell, VA", 
+      "stats_2023": {
+        "rushing_yards": 913,
+        "rushing_tds": 9,
+        "receptions": 19,
+        "receiving_yards": 150,
+        "games": 12
+      },
+      "key_attributes": ["explosiveness", "big play ability", "injury concerns"]
+    },
+    "44": {
+      "name": "J.T. Tuimoloau",
+      "position": "DE",
+      "class": "Junior",
+      "height": "6-4",
+      "weight": "269",
+      "hometown": "Edgewood, WA",
+      "stats_2023": {
+        "tackles": 44,
+        "sacks": 5,
+        "tackles_for_loss": 10.5,
+        "forced_fumbles": 2,
+        "games": 13
+      },
+      "key_attributes": ["pass rusher", "versatility", "USC transfer"]
+    }
+  },
+  "coaching_staff": {
+    "head_coach": "Ryan Day",
+    "offensive_coordinator": "Brian Hartline",
+    "defensive_coordinator": "Jim Knowles" 
+  }
+}

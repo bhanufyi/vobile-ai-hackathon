@@ -1,0 +1,316 @@
+{
+  "game_info": {
+    "game_id": "401525889",
+    "date": "2023-11-25",
+    "teams": {
+      "home": "Ohio State",
+      "away": "Michigan" 
+    },
+    "final_score": {
+      "michigan": 30,
+      "ohio_state": 24
+    },
+    "location": "Michigan Stadium, Ann Arbor, MI",
+    "attendance": 110262,
+    "weather": "32°F, overcast"
+  },
+  "quarters": {
+    "1": {
+      "duration_seconds": 900,
+      "plays": [
+        {
+          "play_id": 1,
+          "timestamp": "14:52",
+          "timestamp_seconds": 892,
+          "possession": "Michigan",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "MICH 25",
+          "play_type": "rush",
+          "description": "Blake Corum rush up the middle for 4 yards (Cody Simon tackle)",
+          "players_involved": ["Blake Corum", "Cody Simon"],
+          "result": {
+            "yards": 4,
+            "first_down": false,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 2,
+          "timestamp": "14:15",
+          "timestamp_seconds": 855,
+          "possession": "Michigan",
+          "down": 2,
+          "distance": 6,
+          "yard_line": "MICH 29",
+          "play_type": "pass",
+          "description": "J.J. McCarthy pass complete to Roman Wilson for 15 yards",
+          "players_involved": ["J.J. McCarthy", "Roman Wilson"],
+          "result": {
+            "yards": 15,
+            "first_down": true,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 3,
+          "timestamp": "13:41",
+          "timestamp_seconds": 821,
+          "possession": "Michigan",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "MICH 44",
+          "play_type": "rush",
+          "description": "Donovan Edwards rush left end for 12 yards (Lathan Ransom tackle)",
+          "players_involved": ["Donovan Edwards", "Lathan Ransom"],
+          "result": {
+            "yards": 12,
+            "first_down": true,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 4,
+          "timestamp": "13:02",
+          "timestamp_seconds": 782,
+          "possession": "Michigan",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "OSU 44",
+          "play_type": "pass",
+          "description": "J.J. McCarthy pass incomplete to Cornelius Johnson (deflected by J.T. Tuimoloau)",
+          "players_involved": ["J.J. McCarthy", "Cornelius Johnson", "J.T. Tuimoloau"],
+          "result": {
+            "yards": 0,
+            "first_down": false,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 5,
+          "timestamp": "12:58",
+          "timestamp_seconds": 778,
+          "possession": "Michigan", 
+          "down": 2,
+          "distance": 10,
+          "yard_line": "OSU 44",
+          "play_type": "rush",
+          "description": "Blake Corum rush up the middle for 8 yards",
+          "players_involved": ["Blake Corum"],
+          "result": {
+            "yards": 8,
+            "first_down": false,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 6,
+          "timestamp": "12:25",
+          "timestamp_seconds": 745,
+          "possession": "Michigan",
+          "down": 3,
+          "distance": 2,
+          "yard_line": "OSU 36",
+          "play_type": "rush", 
+          "description": "Blake Corum rush up the middle for 3 yards, FIRST DOWN",
+          "players_involved": ["Blake Corum"],
+          "result": {
+            "yards": 3,
+            "first_down": true,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 7,
+          "timestamp": "11:48",
+          "timestamp_seconds": 708,
+          "possession": "Michigan",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "OSU 33",
+          "play_type": "pass",
+          "description": "J.J. McCarthy pass complete to Colston Loveland for 18 yards",
+          "players_involved": ["J.J. McCarthy", "Colston Loveland"],
+          "result": {
+            "yards": 18,
+            "first_down": true,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 8,
+          "timestamp": "11:05",
+          "timestamp_seconds": 665,
+          "possession": "Michigan",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "OSU 15",
+          "play_type": "rush",
+          "description": "Blake Corum rush up the middle for 7 yards (Cody Simon tackle)",
+          "players_involved": ["Blake Corum", "Cody Simon"],
+          "result": {
+            "yards": 7,
+            "first_down": false,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 0, "ohio_state": 0}
+        },
+        {
+          "play_id": 9,
+          "timestamp": "10:32",
+          "timestamp_seconds": 632,
+          "possession": "Michigan",
+          "down": 2,
+          "distance": 3,
+          "yard_line": "OSU 8",
+          "play_type": "rush",
+          "description": "Blake Corum rush left tackle for 8 yards, TOUCHDOWN!",
+          "players_involved": ["Blake Corum"],
+          "result": {
+            "yards": 8,
+            "first_down": false,
+            "touchdown": true,
+            "turnover": false
+          },
+          "score_after": {"michigan": 7, "ohio_state": 0},
+          "scoring_play": true
+        }
+      ],
+      "quarter_summary": {
+        "michigan_points": 7,
+        "ohio_state_points": 0,
+        "total_plays": 9,
+        "key_plays": [
+          {
+            "play_id": 9,
+            "description": "Blake Corum 8-yard touchdown run caps opening drive"
+          }
+        ]
+      }
+    },
+    "2": {
+      "duration_seconds": 900,
+      "plays": [
+        {
+          "play_id": 10,
+          "timestamp": "14:45",
+          "timestamp_seconds": 885,
+          "possession": "Ohio State",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "OSU 25",
+          "play_type": "pass",
+          "description": "Kyle McCord pass complete to Marvin Harrison Jr. for 22 yards",
+          "players_involved": ["Kyle McCord", "Marvin Harrison Jr."],
+          "result": {
+            "yards": 22,
+            "first_down": true,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 7, "ohio_state": 0}
+        },
+        {
+          "play_id": 11,
+          "timestamp": "14:12",
+          "timestamp_seconds": 852,
+          "possession": "Ohio State",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "OSU 47",
+          "play_type": "rush",
+          "description": "TreVeyon Henderson rush right end for 15 yards (Will Johnson tackle)",
+          "players_involved": ["TreVeyon Henderson", "Will Johnson"],
+          "result": {
+            "yards": 15,
+            "first_down": true,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 7, "ohio_state": 0}
+        },
+        {
+          "play_id": 12,
+          "timestamp": "13:38",
+          "timestamp_seconds": 818,
+          "possession": "Ohio State",
+          "down": 1,
+          "distance": 10,
+          "yard_line": "MICH 38",
+          "play_type": "pass",
+          "description": "Kyle McCord pass complete to Emeka Egbuka for 14 yards",
+          "players_involved": ["Kyle McCord", "Emeka Egbuka"],
+          "result": {
+            "yards": 14,
+            "first_down": true,
+            "touchdown": false,
+            "turnover": false
+          },
+          "score_after": {"michigan": 7, "ohio_state": 0}
+        }
+      ],
+      "quarter_summary": {
+        "michigan_points": 0,
+        "ohio_state_points": 7,
+        "total_plays": 15,
+        "key_plays": [
+          {
+            "play_id": 10,
+            "description": "Harrison Jr. 22-yard reception starts OSU scoring drive"
+          }
+        ]
+      }
+    }
+  },
+  "key_moments": [
+    {
+      "timestamp": "10:32",
+      "quarter": 1,
+      "description": "Blake Corum scores first touchdown of the game",
+      "significance": "Michigan draws first blood in rivalry game",
+      "momentum_shift": "Michigan"
+    }
+  ],
+  "player_performances": {
+    "Blake Corum": {
+      "carries": 15,
+      "rushing_yards": 86,
+      "rushing_tds": 2,
+      "long_rush": 18,
+      "key_plays": ["10:32 Q1 TD", "8:45 Q3 TD"]
+    },
+    "Marvin Harrison Jr.": {
+      "receptions": 5,
+      "receiving_yards": 118,
+      "receiving_tds": 1,
+      "long_reception": 37,
+      "key_plays": ["14:45 Q2 22-yard catch", "6:12 Q3 TD"]
+    }
+  },
+  "timestamp_index": {
+    "14:52": {"quarter": 1, "play_id": 1},
+    "14:15": {"quarter": 1, "play_id": 2},
+    "13:41": {"quarter": 1, "play_id": 3},
+    "13:02": {"quarter": 1, "play_id": 4},
+    "12:58": {"quarter": 1, "play_id": 5},
+    "12:25": {"quarter": 1, "play_id": 6},
+    "11:48": {"quarter": 1, "play_id": 7},
+    "11:05": {"quarter": 1, "play_id": 8},
+    "10:32": {"quarter": 1, "play_id": 9}
+  }
+}

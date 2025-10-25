@@ -1,0 +1,201 @@
+{
+  "team": "Michigan",
+  "year": 2023,
+  "colors": {
+    "primary": "navy blue",
+    "secondary": "maize yellow",
+    "helmet_description": "distinctive winged helmet with yellow wings on blue background",
+    "home_jersey": "navy blue with maize numbers",
+    "away_jersey": "white with navy numbers",
+    "pants": "maize yellow"
+  },
+  "players": {
+    "0": {
+      "name": "Colston Loveland",
+      "position": "TE",
+      "class": "Sophomore",
+      "height": "6-5",
+      "weight": "245",
+      "hometown": "Gooding, ID",
+      "stats_2023": {
+        "receptions": 55,
+        "receiving_yards": 649,
+        "receiving_tds": 5,
+        "games": 15
+      },
+      "key_attributes": ["reliable hands", "red zone threat", "run blocking"]
+    },
+    "1": {
+      "name": "Will Johnson",
+      "position": "CB",
+      "class": "Sophomore", 
+      "height": "6-2",
+      "weight": "200",
+      "hometown": "Grosse Pointe, MI",
+      "stats_2023": {
+        "interceptions": 6,
+        "pass_breakups": 12,
+        "tackles": 42,
+        "games": 15
+      },
+      "key_attributes": ["shutdown corner", "ball hawk", "lockdown coverage"]
+    },
+    "2": {
+      "name": "Blake Corum",
+      "position": "RB",
+      "class": "Senior",
+      "height": "5-8", 
+      "weight": "200",
+      "hometown": "Baltimore, MD",
+      "stats_2023": {
+        "rushing_yards": 1245,
+        "rushing_tds": 27,
+        "receptions": 15,
+        "receiving_yards": 98,
+        "games": 14
+      },
+      "key_attributes": ["powerful runner", "red zone specialist", "leadership"]
+    },
+    "4": {
+      "name": "Roman Wilson",
+      "position": "WR",
+      "class": "Senior",
+      "height": "6-0",
+      "weight": "185", 
+      "hometown": "Honolulu, HI",
+      "stats_2023": {
+        "receptions": 48,
+        "receiving_yards": 789,
+        "receiving_tds": 12,
+        "games": 15
+      },
+      "key_attributes": ["route running", "clutch catches", "speed"]
+    },
+    "5": {
+      "name": "Mike Sainristil",
+      "position": "CB",
+      "class": "Senior",
+      "height": "5-9",
+      "weight": "180",
+      "hometown": "West Palm Beach, FL",
+      "stats_2023": {
+        "interceptions": 3,
+        "pass_breakups": 8,
+        "tackles": 38,
+        "punt_return_tds": 1,
+        "games": 15
+      },
+      "key_attributes": ["versatile", "return specialist", "veteran leadership"]
+    },
+    "9": {
+      "name": "J.J. McCarthy",
+      "position": "QB",
+      "class": "Junior",
+      "height": "6-3",
+      "weight": "195",
+      "hometown": "La Grange Park, IL",
+      "stats_2023": {
+        "passing_yards": 2991,
+        "passing_tds": 22,
+        "interceptions": 4,
+        "rushing_yards": 202,
+        "rushing_tds": 3,
+        "completion_pct": 72.3,
+        "games": 15
+      },
+      "key_attributes": ["accuracy", "mobility", "clutch performer"]
+    },
+    "10": {
+      "name": "Ronnie Bell",
+      "position": "WR", 
+      "class": "Senior",
+      "height": "6-1",
+      "weight": "190",
+      "hometown": "Kansas City, MO",
+      "stats_2023": {
+        "receptions": 35,
+        "receiving_yards": 465,
+        "receiving_tds": 1,
+        "games": 15
+      },
+      "key_attributes": ["veteran presence", "reliable hands", "leadership"]
+    },
+    "18": {
+      "name": "Cornelius Johnson",
+      "position": "WR",
+      "class": "Senior", 
+      "height": "6-3",
+      "weight": "208",
+      "hometown": "Greenwich, CT",
+      "stats_2023": {
+        "receptions": 42,
+        "receiving_yards": 608,
+        "receiving_tds": 4,
+        "games": 15
+      },
+      "key_attributes": ["size", "contested catches", "red zone target"]
+    },
+    "25": {
+      "name": "Donovan Edwards",
+      "position": "RB",
+      "class": "Junior",
+      "height": "6-0",
+      "weight": "210",
+      "hometown": "West Bloomfield, MI",
+      "stats_2023": {
+        "rushing_yards": 843,
+        "rushing_tds": 9,
+        "receptions": 27,
+        "receiving_yards": 222,
+        "games": 13
+      },
+      "key_attributes": ["versatility", "receiving back", "breakaway speed"]
+    },
+    "32": {
+      "name": "Mason Graham",
+      "position": "DT",
+      "class": "Sophomore",
+      "height": "6-3", 
+      "weight": "320",
+      "hometown": "Anaheim, CA",
+      "stats_2023": {
+        "tackles": 28,
+        "sacks": 2.5,
+        "tackles_for_loss": 5,
+        "games": 15
+      },
+      "key_attributes": ["pass rush", "run stopping", "interior pressure"]
+    },
+    "55": {
+      "name": "LaDarius Henderson",
+      "position": "C",
+      "class": "Senior",
+      "height": "6-3",
+      "weight": "305",
+      "hometown": "Detroit, MI", 
+      "stats_2023": {
+        "games": 15,
+        "starts": 15
+      },
+      "key_attributes": ["veteran center", "line calls", "consistency"]
+    },
+    "77": {
+      "name": "Giovanni El-Hadi",
+      "position": "OT",
+      "class": "Junior",
+      "height": "6-6",
+      "weight": "305",
+      "hometown": "West Bloomfield, MI",
+      "stats_2023": {
+        "games": 15,
+        "starts": 10
+      },
+      "key_attributes": ["size", "athleticism", "pass protection"]
+    }
+  },
+  "coaching_staff": {
+    "head_coach": "Jim Harbaugh",
+    "offensive_coordinator": "Sherrone Moore", 
+    "defensive_coordinator": "Jesse Minter"
+  }
+}
